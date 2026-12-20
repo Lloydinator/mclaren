@@ -1,10 +1,6 @@
 import { useState } from 'react';
 import { Head, Link } from '@inertiajs/react';
 
-const GLOBE_LATITUDES = [-70, -45, -20, 0, 20, 45, 70];
-const GLOBE_LONGITUDES = Array.from({ length: 12 }, (_, i) => i * 30);
-const GLOBE_RADIUS = 92;
-
 export default function Welcome({ auth }) {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -227,46 +223,6 @@ export default function Welcome({ auth }) {
                                             Supporting local entrepreneurs and sustainable business initiatives that create jobs and foster economic growth in communities.
                                         </p>
                                     </div>
-                                </div>
-                            </div>
-                        </section>
-
-                        {/* Globe Section */}
-                        <section className="relative py-16 bg-alabaster">
-                            <div className="flex justify-center px-6">
-                                <div className="relative overflow-hidden w-full max-w-sm sm:max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl p-8 ring-1 ring-white/10 flex flex-col items-center justify-center">
-                                    <div className="mb-6" style={{ perspective: '600px' }}>
-                                        <div className="globe-3d relative w-48 h-48">
-                                            {GLOBE_LATITUDES.map((lat) => (
-                                                <div
-                                                    key={lat}
-                                                    className="absolute inset-0"
-                                                    style={{
-                                                        transformStyle: 'preserve-3d',
-                                                        transform: `rotateX(${lat}deg)`,
-                                                    }}
-                                                >
-                                                    {GLOBE_LONGITUDES.map((lon) => (
-                                                        <div
-                                                            key={lon}
-                                                            className="globe-dot absolute rounded-full bg-amber-300"
-                                                            style={{
-                                                                width: 6,
-                                                                height: 6,
-                                                                top: '50%',
-                                                                left: '50%',
-                                                                marginTop: -3,
-                                                                marginLeft: -3,
-                                                                transform: `rotateY(${lon}deg) translateZ(${GLOBE_RADIUS}px)`,
-                                                            }}
-                                                        />
-                                                    ))}
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-                                    <p className="text-emerald-100 text-lg font-medium">Interactive Map of the World</p>
-                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-amber-400/15 text-amber-300 ring-1 ring-amber-400/30 mt-3">Coming Soon</span>
                                 </div>
                             </div>
                         </section>

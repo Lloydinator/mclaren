@@ -1,5 +1,9 @@
 import { Head, Link } from '@inertiajs/react';
 
+const GLOBE_LATITUDES = [-70, -45, -20, 0, 20, 45, 70];
+const GLOBE_LONGITUDES = Array.from({ length: 12 }, (_, i) => i * 30);
+const GLOBE_RADIUS = 92;
+
 export default function OurStory() {
     return (
         <>
@@ -65,12 +69,38 @@ export default function OurStory() {
                                 </div>
                             </div>
                             <div className="flex justify-center">
-                                <div className="w-full max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl ring-1 ring-white/10 flex items-center justify-center">
-                                    <svg className="w-40 h-40 text-amber-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                        <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1" />
-                                        <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
-                                        <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 15.5) rotate(180)" />
-                                    </svg>
+                                <div className="relative overflow-hidden w-full max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl p-8 ring-1 ring-white/10 flex flex-col items-center justify-center">
+                                    <div className="mb-6" style={{ perspective: '600px' }}>
+                                        <div className="globe-3d relative w-48 h-48">
+                                            {GLOBE_LATITUDES.map((lat) => (
+                                                <div
+                                                    key={lat}
+                                                    className="absolute inset-0"
+                                                    style={{
+                                                        transformStyle: 'preserve-3d',
+                                                        transform: `rotateX(${lat}deg)`,
+                                                    }}
+                                                >
+                                                    {GLOBE_LONGITUDES.map((lon) => (
+                                                        <div
+                                                            key={lon}
+                                                            className="globe-dot absolute rounded-full bg-amber-300"
+                                                            style={{
+                                                                width: 6,
+                                                                height: 6,
+                                                                top: '50%',
+                                                                left: '50%',
+                                                                marginTop: -3,
+                                                                marginLeft: -3,
+                                                                transform: `rotateY(${lon}deg) translateZ(${GLOBE_RADIUS}px)`,
+                                                            }}
+                                                        />
+                                                    ))}
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                    <p className="text-emerald-100 text-lg font-medium">Our Global Reach</p>
                                 </div>
                             </div>
                         </div>
