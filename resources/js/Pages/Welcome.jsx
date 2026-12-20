@@ -22,8 +22,9 @@ export default function Welcome({ auth }) {
                                     <Link href="/" className="flex items-center space-x-3">
                                         <div className="bg-emerald-900 text-amber-300 p-2.5 rounded-xl shadow-sm ring-1 ring-emerald-950/10">
                                             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                                <path d="M12 2L13.09 8.26L22 9L13.09 9.74L12 16L10.91 9.74L2 9L10.91 8.26L12 2Z"/>
-                                                <path d="M12 22L10.91 15.74L2 15L10.91 14.26L12 8L13.09 14.26L22 15L13.09 15.74L12 22Z"/>
+                                                <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                                                <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
+                                                <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 15.5) rotate(180)" />
                                             </svg>
                                         </div>
                                         <div>
@@ -37,9 +38,9 @@ export default function Welcome({ auth }) {
                                         <a href="#" className="text-emerald-950 font-semibold py-1 border-b-2 border-emerald-800 transition-colors">
                                             Home
                                         </a>
-                                        <a href="#" className="text-stone-600 hover:text-emerald-900 font-medium py-1 border-b-2 border-transparent hover:border-emerald-800/40 transition-colors">
+                                        <Link href="/our-story" className="text-stone-600 hover:text-emerald-900 font-medium py-1 border-b-2 border-transparent hover:border-emerald-800/40 transition-colors">
                                             Our Story
-                                        </a>
+                                        </Link>
                                         <Link href="/gallery" className="text-stone-600 hover:text-emerald-900 font-medium py-1 border-b-2 border-transparent hover:border-emerald-800/40 transition-colors">
                                             Gallery
                                         </Link>
@@ -102,9 +103,9 @@ export default function Welcome({ auth }) {
                                                 <a href="#" onClick={() => setMobileMenuOpen(false)} className="block text-emerald-900 font-semibold transition-colors pb-2 border-b-2 border-emerald-800">
                                                     Home
                                                 </a>
-                                                <a href="#" onClick={() => setMobileMenuOpen(false)} className="block text-stone-600 hover:text-emerald-900 font-medium transition-colors pb-2 border-b-2 border-transparent">
+                                                <Link href="/our-story" onClick={() => setMobileMenuOpen(false)} className="block text-stone-600 hover:text-emerald-900 font-medium transition-colors pb-2 border-b-2 border-transparent">
                                                     Our Story
-                                                </a>
+                                                </Link>
                                                 <Link href="/gallery" onClick={() => setMobileMenuOpen(false)} className="block text-stone-600 hover:text-emerald-900 font-medium transition-colors pb-2 border-b-2 border-transparent">
                                                     Gallery
                                                 </Link>
@@ -146,69 +147,73 @@ export default function Welcome({ auth }) {
                         </header>
 
                         {/* Hero Section */}
-                        <section className="relative pt-32 pb-20 overflow-hidden">
-                            <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(6,78,59,0.07),transparent_60%)] pointer-events-none"></div>
-                            <div className="max-w-7xl mx-auto px-6">
-                                <div className="grid lg:grid-cols-2 gap-12 items-center">
-                                    <div className="text-center lg:text-left">
-                                        <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 mb-6 tracking-tight leading-[1.1]">
-                                            Transforming Lives<br />
-                                            <span className="text-emerald-800">Across the World</span>
-                                        </h1>
-                                        <p className="text-lg sm:text-xl text-stone-600 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                                            The McLaren Foundation is dedicated to empowering communities in the world through sustainable philanthropy, education, and healthcare initiatives.
-                                        </p>
-                                        <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                                            <button className="bg-emerald-900 text-white px-8 py-4 rounded-xl hover:bg-emerald-800 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
-                                                Learn Our Mission
-                                            </button>
-                                            <button className="bg-white border border-stone-300 text-stone-800 px-8 py-4 rounded-xl hover:border-emerald-800 hover:text-emerald-900 hover:bg-white shadow-sm hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
-                                                Make a Difference
-                                            </button>
-                                        </div>
-                                    </div>
-                                    <div className="flex justify-center">
-                                        <div className="relative">
-                                            <div className="relative overflow-hidden w-full max-w-sm sm:max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl p-8 ring-1 ring-white/10 flex flex-col items-center justify-center">
-                                                <div className="mb-6" style={{ perspective: '600px' }}>
-                                                    <div className="globe-3d relative w-48 h-48">
-                                                        {GLOBE_LATITUDES.map((lat) => (
-                                                            <div
-                                                                key={lat}
-                                                                className="absolute inset-0"
-                                                                style={{
-                                                                    transformStyle: 'preserve-3d',
-                                                                    transform: `rotateX(${lat}deg)`,
-                                                                }}
-                                                            >
-                                                                {GLOBE_LONGITUDES.map((lon) => (
-                                                                    <div
-                                                                        key={lon}
-                                                                        className="globe-dot absolute rounded-full bg-amber-300"
-                                                                        style={{
-                                                                            width: 6,
-                                                                            height: 6,
-                                                                            top: '50%',
-                                                                            left: '50%',
-                                                                            marginTop: -3,
-                                                                            marginLeft: -3,
-                                                                            transform: `rotateY(${lon}deg) translateZ(${GLOBE_RADIUS}px)`,
-                                                                        }}
-                                                                    />
-                                                                ))}
-                                                            </div>
-                                                        ))}
-                                                    </div>
-                                                </div>
-                                                <p className="text-emerald-100 text-lg font-medium">Interactive Map of the World</p>
-                                                <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-amber-400/15 text-amber-300 ring-1 ring-amber-400/30 mt-3">Coming Soon</span>
-                                            </div>
-                                            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-amber-400/25 rounded-full blur-2xl -z-10"></div>
-                                            <div className="absolute -top-8 -left-8 w-24 h-24 bg-emerald-400/20 rounded-full blur-2xl -z-10"></div>
-                                        </div>
+                        <section className="relative pt-32 pb-24 lg:pt-44 lg:pb-32 overflow-hidden">
+                            {/* Hero background image — full width, right-aligned */}
+                            <div className="absolute inset-0">
+                                <img
+                                    src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1920&q=80"
+                                    alt=""
+                                    aria-hidden="true"
+                                    className="w-full h-full object-cover object-right"
+                                />
+                            </div>
+
+                            <div className="relative max-w-7xl mx-auto px-6">
+                                <div className="max-w-xl text-center lg:text-left">
+                                    <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 mb-6 tracking-tight leading-[1.1]">
+                                        Transforming Lives<br />
+                                        <span className="text-emerald-800">Across the World</span>
+                                    </h1>
+                                    <p className="text-lg sm:text-xl text-stone-600 mb-8 leading-relaxed">
+                                        The McLaren Foundation is dedicated to empowering communities in the world through sustainable philanthropy, education, and healthcare initiatives.
+                                    </p>
+                                    <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                                        <button className="bg-emerald-900 text-white px-8 py-4 rounded-xl hover:bg-emerald-800 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
+                                            Learn Our Mission
+                                        </button>
+                                        <button className="bg-white border border-stone-300 text-stone-800 px-8 py-4 rounded-xl hover:border-emerald-800 hover:text-emerald-900 hover:bg-white shadow-sm hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
+                                            Make a Difference
+                                        </button>
                                     </div>
                                 </div>
                             </div>
+
+                            {/* Spinning globe — commented out for now
+                            <div className="relative overflow-hidden w-full max-w-sm sm:max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl p-8 ring-1 ring-white/10 flex flex-col items-center justify-center">
+                                <div className="mb-6" style={{ perspective: '600px' }}>
+                                    <div className="globe-3d relative w-48 h-48">
+                                        {GLOBE_LATITUDES.map((lat) => (
+                                            <div
+                                                key={lat}
+                                                className="absolute inset-0"
+                                                style={{
+                                                    transformStyle: 'preserve-3d',
+                                                    transform: `rotateX(${lat}deg)`,
+                                                }}
+                                            >
+                                                {GLOBE_LONGITUDES.map((lon) => (
+                                                    <div
+                                                        key={lon}
+                                                        className="globe-dot absolute rounded-full bg-amber-300"
+                                                        style={{
+                                                            width: 6,
+                                                            height: 6,
+                                                            top: '50%',
+                                                            left: '50%',
+                                                            marginTop: -3,
+                                                            marginLeft: -3,
+                                                            transform: `rotateY(${lon}deg) translateZ(${GLOBE_RADIUS}px)`,
+                                                        }}
+                                                    />
+                                                ))}
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                                <p className="text-emerald-100 text-lg font-medium">Interactive Map of the World</p>
+                                <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-amber-400/15 text-amber-300 ring-1 ring-amber-400/30 mt-3">Coming Soon</span>
+                            </div>
+                            */}
                         </section>
 
                         {/* Our Impact Section */}
@@ -323,8 +328,9 @@ export default function Welcome({ auth }) {
                                         <div className="flex items-center space-x-3 mb-6">
                                             <div className="bg-emerald-900/80 ring-1 ring-emerald-700/50 text-amber-300 p-2.5 rounded-xl">
                                                 <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                                    <path d="M12 2L13.09 8.26L22 9L13.09 9.74L12 16L10.91 9.74L2 9L10.91 8.26L12 2Z"/>
-                                                    <path d="M12 22L10.91 15.74L2 15L10.91 14.26L12 8L13.09 14.26L22 15L13.09 15.74L12 22Z"/>
+                                                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
+                                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 15.5) rotate(180)" />
                                                 </svg>
                                             </div>
                                             <div>

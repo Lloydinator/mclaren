@@ -17,6 +17,10 @@ Route::get('/', function () {
 
 Route::get('/gallery', [GalleryController::class, 'index'])->name('gallery');
 
+Route::get('/our-story', function () {
+    return Inertia::render('OurStory');
+})->name('our-story');
+
 Route::get('/dashboard', function () {
     return Inertia::render('Dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');

@@ -16,10 +16,12 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        if (! User::where('email', 'test@example.com')->exists()) {
+            User::factory()->create([
+                'name' => 'Test User',
+                'email' => 'test@example.com',
+            ]);
+        }
 
         $this->seedGalleryImages();
     }
@@ -45,13 +47,15 @@ class DatabaseSeeder extends Seeder
         ];
 
         foreach ($images as $index => $image) {
-            GalleryImage::create([
-                'title' => $image['title'],
-                'description' => $image['description'],
-                'image_url' => 'https://picsum.photos/seed/mclaren-gallery-' . ($index + 1) . '/900/700',
-                'category' => $image['category'],
-                'sort_order' => $index,
-            ]);
+            GalleryImage::updateOrCreate(
+                ['title' => $image['title']],
+                [
+                    'description' => $image['description'],
+                    'image_url' => 'https://picsum.photos/seed/mclaren-gallery-' . ($index + 1) . '/1920/1280',
+                    'category' => $image['category'],
+                    'sort_order' => $index,
+                ]
+            );
         }
     }
 }
