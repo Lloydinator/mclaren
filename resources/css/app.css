@@ -1,3 +1,27 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@keyframes globe-spin {
+    from {
+        transform: rotateX(-15deg) rotateY(0deg);
+    }
+    to {
+        transform: rotateX(-15deg) rotateY(360deg);
+    }
+}
+
+.globe-3d {
+    transform-style: preserve-3d;
+    animation: globe-spin 12s linear infinite;
+}
+
+.globe-dot {
+    transition: scale 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.globe-dot:hover {
+    scale: 1.8;
+    background-color: #ffffff;
+}

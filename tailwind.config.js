@@ -14,6 +14,12 @@ export default {
         extend: {
             fontFamily: {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
+                display: ['Fraunces', ...defaultTheme.fontFamily.serif],
+            },
+            colors: {
+                alabaster: '#FAF9F5',
+                sand: '#F2EFE9',
+                ink: '#021F18',
             },
         },
     },
