@@ -53,6 +53,7 @@ export default function Welcome({ auth }) {
                                             </Link>
                                         ) : (
                                             <>
+                                                {/* Log in / Register commented out for now
                                                 <Link
                                                     href={route('login')}
                                                     className="text-stone-700 hover:text-emerald-900 px-3.5 py-2 rounded-lg transition-colors font-medium"
@@ -65,6 +66,7 @@ export default function Welcome({ auth }) {
                                                 >
                                                     Register
                                                 </Link>
+                                                */}
                                             </>
                                         )}
                                     </div>
@@ -119,6 +121,7 @@ export default function Welcome({ auth }) {
                                                     </Link>
                                                 ) : (
                                                     <>
+                                                        {/* Log in / Register commented out for now
                                                         <Link
                                                             href={route('login')}
                                                             onClick={() => setMobileMenuOpen(false)}
@@ -133,6 +136,7 @@ export default function Welcome({ auth }) {
                                                         >
                                                             Register
                                                         </Link>
+                                                        */}
                                                     </>
                                                 )}
                                             </div>
