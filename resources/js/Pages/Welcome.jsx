@@ -186,7 +186,7 @@ export default function Welcome({ auth }) {
                                 <div className="text-center mb-16">
                                     <h3 className="font-display text-4xl font-bold text-stone-900 mb-4 tracking-tight">Our Impact</h3>
                                     <p className="text-xl text-stone-600 max-w-3xl mx-auto">
-                                        We want the foundation to be more than an organization that distributes donations. It should be about dignity, sustainability, and genuine human connections, understanding their needs and make sure our contributions have a lasting impact.
+                                        Working together to create genuine human connections, understanding their needs, and making sure our contributions have a lasting impact.
                                     </p>
                                 </div>
                                 <div className="grid md:grid-cols-3 gap-8">
