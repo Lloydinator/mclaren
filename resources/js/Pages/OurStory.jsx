@@ -114,13 +114,14 @@ export default function OurStory() {
                             <div className="bg-white rounded-2xl p-8 lg:p-10 border border-stone-200/80 border-t-4 border-t-emerald-800 shadow-sm">
                                 <h3 className="font-display text-2xl font-bold text-stone-900 mb-4 tracking-tight">Our Mission</h3>
                                 <p className="text-stone-600 leading-relaxed">
-                                    Our mission is to equip communities with the tools and knowledge they need to thrive, focusing on education, healthcare, and economic development, so that progress is both lasting and locally led.
+                                    As we explore the world and embrace the beauty, culture, and hospitality of different countries, we believe in giving something meaningful in return. Through acts of kindness, community support, and educational assistances, we aim to leave every destination a little better than we found it.
+                                    To support schools, churches, children, families, and understanding communities in countries around the world through charitable contributions, educational resources, community projects, and humanitarian outreach.
                                 </p>
                             </div>
                             <div className="bg-white rounded-2xl p-8 lg:p-10 border border-stone-200/80 border-t-4 border-t-emerald-800 shadow-sm">
                                 <h3 className="font-display text-2xl font-bold text-stone-900 mb-4 tracking-tight">Our Vision</h3>
                                 <p className="text-stone-600 leading-relaxed">
-                                    We envision a world where every community has the resources and confidence to build a healthy, educated, and prosperous future for generations to come.
+                                    To create a world where traveling and giving back go hand in hand. We believe that every country we visit has something beautiful to offer, and we have a responsibility to contribute to the communities that welcome us.
                                 </p>
                             </div>
                         </div>
@@ -133,20 +134,24 @@ export default function OurStory() {
                         <div className="text-center mb-16">
                             <h2 className="font-display text-3xl sm:text-4xl font-bold text-stone-900 mb-4 tracking-tight">Our Values</h2>
                             <p className="text-xl text-stone-600 max-w-2xl mx-auto">
-                                These are the principles that guide every decision we make and every partnership we enter into.
+                                Exploring the world, touching lives, and leaving footprints of kindness.
                             </p>
                         </div>
                         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                            {['Integrity', 'Compassion', 'Sustainability', 'Collaboration'].map((value) => (
-                                <div key={value} className="group bg-white rounded-2xl p-8 border border-stone-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                            {{
+                              'Integrity': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
+                              'Compassion': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
+                              'Sustainability': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
+                              'Collaboration': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.'}.map((key, value) => (
+                                <div key={key} className="group bg-white rounded-2xl p-8 border border-stone-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                                     <div className="w-14 h-14 bg-emerald-50 text-emerald-800 ring-1 ring-emerald-900/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 group-hover:text-white transition-colors duration-300">
                                         <svg className="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                             <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 10) scale(2.5)" />
                                         </svg>
                                     </div>
-                                    <h3 className="text-xl font-bold text-stone-900 mb-3">{value}</h3>
+                                    <h3 className="text-xl font-bold text-stone-900 mb-3">{key}</h3>
                                     <p className="text-stone-600 leading-relaxed">
-                                        We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.
+                                        {value}
                                     </p>
                                 </div>
                             ))}
@@ -160,7 +165,7 @@ export default function OurStory() {
                         <div className="text-center mb-16">
                             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4 tracking-tight">Our Journey</h2>
                             <p className="text-xl text-emerald-100/80 max-w-2xl mx-auto">
-                                A few of the milestones that have shaped who we are today.
+                                Travel the world. Touch lives. Leave a legacy 
                             </p>
                         </div>
                         <div className="grid md:grid-cols-3 gap-8">
