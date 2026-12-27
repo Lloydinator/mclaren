@@ -138,11 +138,12 @@ export default function OurStory() {
                             </p>
                         </div>
                         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                            {{
-                              'Integrity': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
-                              'Compassion': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
-                              'Sustainability': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.', 
-                              'Collaboration': 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.'}.map((key, value) => (
+                            {Object.entries({
+                                Integrity: 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.',
+                                Compassion: 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.',
+                                Sustainability: 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.',
+                                Collaboration: 'We hold ourselves to the highest standards and follow through on every commitment we make to the communities we serve.',
+                            }).map(([key, value]) => (
                                 <div key={key} className="group bg-white rounded-2xl p-8 border border-stone-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                                     <div className="w-14 h-14 bg-emerald-50 text-emerald-800 ring-1 ring-emerald-900/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 group-hover:text-white transition-colors duration-300">
                                         <svg className="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
