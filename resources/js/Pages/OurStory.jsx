@@ -1,4 +1,5 @@
 import { Head, Link } from '@inertiajs/react';
+import Navbar from '@/Components/Navbar';
 
 const GLOBE_LATITUDES = [-70, -45, -20, 0, 20, 45, 70];
 const GLOBE_LONGITUDES = Array.from({ length: 12 }, (_, i) => i * 30);
@@ -9,32 +10,7 @@ export default function OurStory() {
         <>
             <Head title="Our Story" />
             <div className="bg-alabaster text-stone-900 antialiased selection:bg-emerald-900 selection:text-white">
-                {/* Header */}
-                <header className="sticky top-0 z-40 border-b border-stone-200/60 bg-alabaster/80 backdrop-blur-md">
-                    <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-                        <Link href="/" className="flex items-center space-x-3">
-                            <div className="bg-emerald-900 text-amber-300 p-2 rounded-xl shadow-sm ring-1 ring-emerald-950/10">
-                                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
-                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 15.5) rotate(180)" />
-                                </svg>
-                            </div>
-                            <span className="block text-lg sm:text-xl font-bold tracking-tight text-stone-900 leading-none">McLaren Foundation</span>
-                        </Link>
-                        <nav className="flex items-center space-x-8">
-                            <Link href="/" className="text-stone-600 hover:text-emerald-900 font-medium py-1 border-b-2 border-transparent hover:border-emerald-800/40 transition-colors">
-                                Home
-                            </Link>
-                            <Link href="/our-story" className="text-emerald-950 font-semibold py-1 border-b-2 border-emerald-800 transition-colors">
-                                Our Story
-                            </Link>
-                            <Link href="/gallery" className="text-stone-600 hover:text-emerald-900 font-medium py-1 border-b-2 border-transparent hover:border-emerald-800/40 transition-colors">
-                                Gallery
-                            </Link>
-                        </nav>
-                    </div>
-                </header>
+                <Navbar />
 
                 {/* Hero */}
                 <section className="relative overflow-hidden py-20 sm:py-24">

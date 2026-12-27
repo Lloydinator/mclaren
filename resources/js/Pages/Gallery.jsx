@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Head, Link } from '@inertiajs/react';
+import { Head } from '@inertiajs/react';
+import Navbar from '@/Components/Navbar';
 
 export default function Gallery({ images }) {
     const [filter, setFilter] = useState('All');
@@ -143,32 +144,7 @@ export default function Gallery({ images }) {
                     <div className="absolute inset-0 bg-gradient-to-b from-emerald-950/70 via-transparent to-emerald-950/85"></div>
                 </div>
 
-                {/* Header */}
-                <header className="absolute inset-x-0 top-0 z-40">
-                    <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-                        <Link href="/" className="flex items-center space-x-3">
-                            <div className="bg-emerald-900/70 text-amber-300 p-2 rounded-xl shadow-sm ring-1 ring-white/10 backdrop-blur-sm">
-                                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
-                                    <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 15.5) rotate(180)" />
-                                </svg>
-                            </div>
-                            <span className="block text-lg sm:text-xl font-bold tracking-tight text-white leading-none">McLaren Foundation</span>
-                        </Link>
-                        <nav className="flex items-center space-x-8">
-                            <Link href="/" className="text-stone-300 hover:text-white font-medium py-1 border-b-2 border-transparent hover:border-amber-300/60 transition-colors">
-                                Home
-                            </Link>
-                            <Link href="/our-story" className="text-stone-300 hover:text-white font-medium py-1 border-b-2 border-transparent hover:border-amber-300/60 transition-colors">
-                                Our Story
-                            </Link>
-                            <Link href="/gallery" className="text-white font-semibold py-1 border-b-2 border-amber-300 transition-colors">
-                                Gallery
-                            </Link>
-                        </nav>
-                    </div>
-                </header>
+                <Navbar variant="dark" />
 
                 {/* Category Filter */}
                 <div className="absolute inset-x-0 top-20 z-30 flex flex-wrap justify-center gap-3 px-6">
