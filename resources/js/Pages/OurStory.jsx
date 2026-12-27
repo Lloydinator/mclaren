@@ -69,7 +69,7 @@ export default function OurStory() {
                                 </div>
                             </div>
                             <div className="flex justify-center">
-                                <div className="relative overflow-hidden w-full max-w-md aspect-square bg-gradient-to-br from-emerald-950 via-emerald-900 to-stone-900 rounded-3xl shadow-2xl p-8 ring-1 ring-white/10 flex flex-col items-center justify-center">
+                                <div className="relative overflow-hidden w-full max-w-md aspect-square bg-jade-200 rounded-3xl shadow-2xl p-8 ring-1 ring-jade-300 flex flex-col items-center justify-center">
                                     <div className="mb-6" style={{ perspective: '600px' }}>
                                         <div className="globe-3d relative w-48 h-48">
                                             {GLOBE_LATITUDES.map((lat) => (
@@ -84,7 +84,7 @@ export default function OurStory() {
                                                     {GLOBE_LONGITUDES.map((lon) => (
                                                         <div
                                                             key={lon}
-                                                            className="globe-dot absolute rounded-full bg-amber-300"
+                                                            className="globe-dot absolute rounded-full bg-emerald-700"
                                                             style={{
                                                                 width: 6,
                                                                 height: 6,
@@ -100,7 +100,7 @@ export default function OurStory() {
                                             ))}
                                         </div>
                                     </div>
-                                    <p className="text-emerald-100 text-lg font-medium">Our Global Reach</p>
+                                    <p className="text-emerald-800 text-lg font-medium">Our Global Reach</p>
                                 </div>
                             </div>
                         </div>
@@ -161,11 +161,11 @@ export default function OurStory() {
                 </section>
 
                 {/* History / Timeline */}
-                <section className="py-20 bg-emerald-950 text-white">
+                <section className="py-20 bg-jade-200 text-stone-900">
                     <div className="max-w-7xl mx-auto px-6">
                         <div className="text-center mb-16">
                             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4 tracking-tight">Our Journey</h2>
-                            <p className="text-xl text-emerald-100/80 max-w-2xl mx-auto">
+                            <p className="text-xl text-stone-600 max-w-2xl mx-auto">
                                 Travel the world. Touch lives. Leave a legacy 
                             </p>
                         </div>
@@ -175,9 +175,9 @@ export default function OurStory() {
                                 { year: '2019', text: 'We expanded into healthcare and economic programs, reaching hundreds of families across new regions.' },
                                 { year: '2024', text: 'Our network now spans dozens of communities, with thousands of lives touched each year through our partners.' },
                             ].map((item) => (
-                                <div key={item.year} className="text-center border border-emerald-800/60 rounded-2xl p-8 bg-white/[0.04]">
-                                    <div className="text-4xl font-extrabold text-amber-300 tracking-tight tabular-nums mb-3">{item.year}</div>
-                                    <p className="text-emerald-100/80 leading-relaxed">{item.text}</p>
+                                <div key={item.year} className="text-center border border-jade-300 rounded-2xl p-8 bg-white">
+                                    <div className="text-4xl font-extrabold text-emerald-700 tracking-tight tabular-nums mb-3">{item.year}</div>
+                                    <p className="text-stone-600 leading-relaxed">{item.text}</p>
                                 </div>
                             ))}
                         </div>
@@ -203,11 +203,11 @@ export default function OurStory() {
                 </section>
 
                 {/* Footer */}
-                <footer className="bg-ink text-stone-200 py-16 border-t border-emerald-900/50">
+                <footer className="bg-jade-200 text-stone-700 py-16 border-t border-jade-300">
                     <div className="max-w-7xl mx-auto px-6">
                         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
                             <div className="flex items-center space-x-3">
-                                <div className="bg-emerald-900/80 ring-1 ring-emerald-700/50 text-amber-300 p-2.5 rounded-xl">
+                                <div className="bg-white ring-1 ring-jade-300 text-emerald-700 p-2.5 rounded-xl">
                                     <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                         <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
                                         <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
@@ -216,16 +216,16 @@ export default function OurStory() {
                                 </div>
                                 <div>
                                     <h4 className="text-xl font-bold">McLaren Foundation</h4>
-                                    <p className="text-amber-200 text-sm">Empowering the world</p>
+                                    <p className="text-emerald-700 text-sm">Empowering the world</p>
                                 </div>
                             </div>
-                            <nav className="flex items-center space-x-8 text-sm text-stone-300">
-                                <Link href="/" className="hover:text-white transition-colors duration-150">Home</Link>
-                                <Link href="/our-story" className="hover:text-white transition-colors duration-150">Our Story</Link>
-                                <Link href="/gallery" className="hover:text-white transition-colors duration-150">Gallery</Link>
+                            <nav className="flex items-center space-x-8 text-sm text-stone-600">
+                                <Link href="/" className="hover:text-emerald-800 transition-colors duration-150">Home</Link>
+                                <Link href="/our-story" className="hover:text-emerald-800 transition-colors duration-150">Our Story</Link>
+                                <Link href="/gallery" className="hover:text-emerald-800 transition-colors duration-150">Gallery</Link>
                             </nav>
                         </div>
-                        <div className="border-t border-white/10 mt-12 pt-8 text-center text-sm text-stone-400">
+                        <div className="border-t border-jade-300 mt-12 pt-8 text-center text-sm text-stone-500">
                             <p>© 2024 McLaren Foundation. All rights reserved. Making a difference in the world.</p>
                         </div>
                     </div>

@@ -6,7 +6,7 @@ export default function Welcome({ auth }) {
 
     return (
         <>
-            <Head title="McLaren Foundation - Transforming Lives in the world" />
+            <Head title="Travelers With Purpose: The McLaren Foundation" />
             <div className="bg-alabaster text-stone-900 selection:bg-emerald-900 selection:text-white antialiased">
                 <div className="relative min-h-screen">
                     <div className="relative w-full">
@@ -156,19 +156,20 @@ export default function Welcome({ auth }) {
                                     aria-hidden="true"
                                     className="w-full h-full object-cover object-right"
                                 />
+                                <div className="absolute inset-0 bg-gradient-to-r from-alabaster via-alabaster/80 to-transparent"></div>
                             </div>
 
                             <div className="relative max-w-7xl mx-auto px-6">
                                 <div className="max-w-xl text-center lg:text-left">
                                     <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 mb-6 tracking-tight leading-[1.1]">
                                         Transforming Lives<br />
-                                        <span className="text-emerald-800">Across the World</span>
+                                        <span className="text-emerald-700">Across the World</span>
                                     </h1>
                                     <p className="text-lg sm:text-xl text-stone-600 mb-8 leading-relaxed">
                                         The McLaren Foundation is dedicated to empowering communities in the world through sustainable philanthropy, education, and healthcare initiatives.
                                     </p>
                                     <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                                        <button className="bg-emerald-900 text-white px-8 py-4 rounded-xl hover:bg-emerald-800 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
+                                        <button className="bg-jade-300 text-emerald-900 px-8 py-4 rounded-xl hover:bg-jade-400 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
                                             Learn Our Mission
                                         </button>
                                         <button className="bg-white border border-stone-300 text-stone-800 px-8 py-4 rounded-xl hover:border-emerald-800 hover:text-emerald-900 hover:bg-white shadow-sm hover:-translate-y-0.5 transition-all duration-200 font-semibold text-base sm:text-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2">
@@ -232,31 +233,31 @@ export default function Welcome({ auth }) {
                         </section>
 
                         {/* Statistics Section */}
-                        <section className="relative overflow-hidden py-24 bg-emerald-950 text-white border-y border-emerald-900">
-                            <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.12),transparent_70%)] pointer-events-none"></div>
+                        <section className="relative overflow-hidden py-24 bg-jade-200 text-stone-900 border-y border-jade-300">
+                            <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.08),transparent_70%)] pointer-events-none"></div>
                             <div className="max-w-7xl mx-auto px-6">
                                 <div className="text-center mb-16">
                                     <h3 className="font-display text-4xl font-bold mb-4 tracking-tight">Making a Difference Together</h3>
-                                    <p className="text-xl text-emerald-100/80 max-w-3xl mx-auto">
+                                    <p className="text-xl text-stone-600 max-w-3xl mx-auto">
                                         Our commitment to the world is measured not just in resources invested, but in lives transformed
                                     </p>
                                 </div>
-                                <div className="grid grid-cols-2 md:grid-cols-4 gap-y-10 md:gap-0 md:divide-x md:divide-emerald-800/60">
+                                <div className="grid grid-cols-2 md:grid-cols-4 gap-y-10 md:gap-0 md:divide-x md:divide-jade-300">
                                     <div className="text-center px-4">
-                                        <div className="text-4xl sm:text-5xl font-extrabold text-amber-300 tracking-tight tabular-nums mb-2">150+</div>
-                                        <div className="text-sm sm:text-base font-medium text-emerald-100/80 tracking-wide">Communities Served</div>
+                                        <div className="text-4xl sm:text-5xl font-extrabold text-emerald-700 tracking-tight tabular-nums mb-2">150+</div>
+                                        <div className="text-sm sm:text-base font-medium text-stone-600 tracking-wide">Communities Served</div>
                                     </div>
                                     <div className="text-center px-4">
-                                        <div className="text-4xl sm:text-5xl font-extrabold text-amber-300 tracking-tight tabular-nums mb-2">50,000+</div>
-                                        <div className="text-sm sm:text-base font-medium text-emerald-100/80 tracking-wide">Lives Impacted</div>
+                                        <div className="text-4xl sm:text-5xl font-extrabold text-emerald-700 tracking-tight tabular-nums mb-2">50,000+</div>
+                                        <div className="text-sm sm:text-base font-medium text-stone-600 tracking-wide">Lives Impacted</div>
                                     </div>
                                     <div className="text-center px-4">
-                                        <div className="text-4xl sm:text-5xl font-extrabold text-amber-300 tracking-tight tabular-nums mb-2">25</div>
-                                        <div className="text-sm sm:text-base font-medium text-emerald-100/80 tracking-wide">Countries Reached</div>
+                                        <div className="text-4xl sm:text-5xl font-extrabold text-emerald-700 tracking-tight tabular-nums mb-2">25</div>
+                                        <div className="text-sm sm:text-base font-medium text-stone-600 tracking-wide">Countries Reached</div>
                                     </div>
                                     <div className="text-center px-4">
-                                        <div className="text-4xl sm:text-5xl font-extrabold text-amber-300 tracking-tight tabular-nums mb-2">$2M+</div>
-                                        <div className="text-sm sm:text-base font-medium text-emerald-100/80 tracking-wide">Funds Distributed</div>
+                                        <div className="text-4xl sm:text-5xl font-extrabold text-emerald-700 tracking-tight tabular-nums mb-2">$2M+</div>
+                                        <div className="text-sm sm:text-base font-medium text-stone-600 tracking-wide">Funds Distributed</div>
                                     </div>
                                 </div>
                             </div>
@@ -285,12 +286,12 @@ export default function Welcome({ auth }) {
                         </section>
 
                         {/* Footer */}
-                        <footer className="bg-ink text-stone-200 py-16 border-t border-emerald-900/50">
+                        <footer className="bg-jade-200 text-stone-700 py-16 border-t border-jade-300">
                             <div className="max-w-7xl mx-auto px-6">
                                 <div className="grid md:grid-cols-4 gap-8">
                                     <div className="md:col-span-2">
                                         <div className="flex items-center space-x-3 mb-6">
-                                            <div className="bg-emerald-900/80 ring-1 ring-emerald-700/50 text-amber-300 p-2.5 rounded-xl">
+                                            <div className="bg-white ring-1 ring-jade-300 text-emerald-700 p-2.5 rounded-xl">
                                                 <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                                     <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
                                                     <path d="M0 3.5C-0.8 2 -3 2 -3 -0.5C-3 -2.3 -1.5 -3.3 0 -1.2C1.5 -3.3 3 -2.3 3 -0.5C3 2 0.8 2 0 3.5Z" transform="translate(12 8.5)" />
@@ -299,33 +300,33 @@ export default function Welcome({ auth }) {
                                             </div>
                                             <div>
                                                 <h4 className="text-xl font-bold">McLaren Foundation</h4>
-                                                <p className="text-amber-200 text-sm">Empowering the world</p>
+                                                <p className="text-emerald-700 text-sm">Empowering the world</p>
                                             </div>
                                         </div>
-                                        <p className="text-stone-300 leading-relaxed mb-6 max-w-md">
+                                        <p className="text-stone-600 leading-relaxed mb-6 max-w-md">
                                             Dedicated to creating sustainable change through education, healthcare, and economic development across the world.
                                         </p>
                                     </div>
                                     <div>
-                                        <h5 className="text-xs font-semibold uppercase tracking-wider text-amber-300/90 mb-5">Our Programs</h5>
-                                        <ul className="space-y-3 text-sm text-stone-300">
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Education Initiative</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Healthcare Access</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Economic Development</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Community Partnerships</a></li>
+                                        <h5 className="text-xs font-semibold uppercase tracking-wider text-emerald-700 mb-5">Our Programs</h5>
+                                        <ul className="space-y-3 text-sm text-stone-600">
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Education Initiative</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Healthcare Access</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Economic Development</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Community Partnerships</a></li>
                                         </ul>
                                     </div>
                                     <div>
-                                        <h5 className="text-xs font-semibold uppercase tracking-wider text-amber-300/90 mb-5">Get Involved</h5>
-                                        <ul className="space-y-3 text-sm text-stone-300">
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Donate</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Volunteer</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Partner with Us</a></li>
-                                            <li><a href="#" className="hover:text-white transition-colors duration-150">Newsletter</a></li>
+                                        <h5 className="text-xs font-semibold uppercase tracking-wider text-emerald-700 mb-5">Get Involved</h5>
+                                        <ul className="space-y-3 text-sm text-stone-600">
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Donate</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Volunteer</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Partner with Us</a></li>
+                                            <li><a href="#" className="hover:text-emerald-800 transition-colors duration-150">Newsletter</a></li>
                                         </ul>
                                     </div>
                                 </div>
-                                <div className="border-t border-white/10 mt-12 pt-8 text-center text-sm text-stone-400">
+                                <div className="border-t border-jade-300 mt-12 pt-8 text-center text-sm text-stone-500">
                                     <p>
                                         © 2024 McLaren Foundation. All rights reserved. Making a difference in the world.
                                     </p>

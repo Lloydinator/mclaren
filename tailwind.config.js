@@ -20,6 +20,12 @@ export default {
                 alabaster: '#FAF9F5',
                 sand: '#F2EFE9',
                 ink: '#021F18',
+                jade: {
+                    100: '#E9F5EE',
+                    200: '#D3E8DA',
+                    300: '#B5D4C1',
+                    400: '#93BEA6',
+                },
             },
         },
     },
